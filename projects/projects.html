@@ -205,9 +205,7 @@
       healthcare: {
         title: "Proactive Healthcare using SDoH",
         description: "Predictive healthcare model utilizing Social Determinants of Health to forecast health risks for proactive interventions.",
-        image: "images/healthcare.png",
-        tech: ["Python", "Flask", "Data Science", "AIML", "Visualization"],
-        github: "https://github.com/yourusername/healthcare-sdoh"
+        tech: ["Python", "Flask", "Data Science", "AIML", "Visualization"]
       },
       expense: {
   title: "Personal Expense Tracker",
@@ -287,17 +285,13 @@ description: `
       travel: {
         title: "Travel Management System",
         description: "Tool for managing travel bookings, destinations, and itinerary planning with an easy-to-use interface.",
-        image: "images/travel.png",
-        tech: ["HTML", "CSS", "Bootstrap", "DBMS", "SQL"],
-        github: "https://github.com/yourusername/travel-management"
+        tech: ["HTML", "CSS", "Bootstrap", "DBMS", "SQL"]
       },
       bus: {
         title: "Real-Time Bus Tracking System",
         description: "Live tracking of buses with Google Maps integration, ideal for campus or city-based transportation.",
-        image: "images/bus.png",
 
-        tech: ["HTML", "CSS", "Bootstrap", "DBMS", "API"],
-        github: "https://github.com/yourusername/bus-tracking"
+        tech: ["HTML", "CSS", "Bootstrap", "DBMS", "API"]
       },
       sentiment: {
         title: "Sentiment Analysis on Customer Reviews",
@@ -354,9 +348,8 @@ description: `
       thinkbit: {
         title: "ThinkBit - Aptitude Practice",
         description: "Interactive web-based aptitude training platform for students and job seekers with instant feedback.",
-        image: "images/thinkbit.png",
         tech: ["HTML", "CSS", "JavaScript"],
-        github: "https://github.com/yourusername/thinkbit"
+        github: "https://github.com/Anaghaank/ThinkBit"
       }
     };
 
@@ -366,7 +359,7 @@ description: `
 
       const images = project.images
         ? project.images.map(src => `<img src="${src}" alt="Screenshot">`).join("")
-        : `<img src="${project.image}" alt="Screenshot">`;
+        : "";
 
       const techHTML = project.tech
         .map(tech => `<span>${tech}</span>`)
@@ -377,7 +370,7 @@ description: `
       <p>${project.description}</p>
       ${images}
       <div class="tech-stack">${techHTML}</div>
-      <a class="github-link" href="${project.github}" target="_blank">🔗 View on GitHub</a>
+      ${project.github ? `<a class="github-link" href="${project.github}" target="_blank">🔗 View on GitHub</a>` : ""}
     `;
     }
   </script>
