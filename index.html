@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Anagha Ankolekar | Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Allura&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
-:root{--espresso:#161616;--coffee:#545b57;--cream:#f7f7f5;--latte:#e9ebe8;--teal:#0e7a5a;--mint:#7fd3b4;--line:#d8dbd7;
---head:'Oswald','Arial Narrow',sans-serif;--body:'Figtree','Segoe UI',sans-serif}
+:root{--espresso:#1d1e19;--coffee:#5a5a4c;--cream:#ebe5da;--latte:#ded6c8;--teal:#4d5a3f;--mint:#b9c4a4;--line:#c9c0b0;
+--head:'Bodoni Moda',Didot,Georgia,serif;--body:'Figtree','Segoe UI',sans-serif}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{background:var(--cream);color:var(--espresso);font:400 17px/1.65 var(--body)}
@@ -135,7 +135,7 @@ footer{background:var(--espresso);color:var(--latte);text-align:center;padding:2
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
     
 /* editorial */
-header,.profile{background:#f7f7f5}
+header,.profile{background:#ebe5da}
 .hero{padding:28px 24px 0;overflow:hidden}
 .hero-meta{border:0;padding:0;margin-bottom:12px;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase}
 .mono{font:500 1.3rem var(--head);color:var(--teal)}
@@ -165,6 +165,46 @@ h2{letter-spacing:.04em}
 #contact a{color:var(--teal)}
 footer{background:var(--latte);color:var(--coffee);border-color:var(--line)}
 @media (max-width:900px){.hero-content{grid-template-columns:1fr}.hero-text{padding-bottom:12px}.hero-image img{height:auto;width:min(380px,90%)}.features{gap:36px}}
+    
+/* poster front page */
+.flow{display:none}
+.poster{--h:max(700px,calc(100vh - 56px));position:relative;height:var(--h);overflow:hidden;background:linear-gradient(115deg,#e9e3d8 0 45%,#ddd5c7 100%);isolation:isolate}
+.poster>*{position:absolute}
+.p-block{right:0;top:0;width:42%;height:58%;background:#b7ae9f}
+.p-circle{left:52%;top:11%;width:min(calc(var(--h)*.66),86vw);aspect-ratio:1;border-radius:50%;background:#4d5a3f;translate:-50% 0}
+.p-name{right:3%;top:4%;writing-mode:vertical-rl;font:700 calc(var(--h)*.178)/.9 'Bodoni Moda',Didot,Georgia,serif;color:#1d1e19;animation:rise 1s .2s ease both}
+.p-photo{left:52%;bottom:0;height:91%;max-width:none;translate:-50% 0;filter:drop-shadow(-22px 12px 26px rgba(29,30,25,.3));animation:rise 1s ease both}
+.p-frame{left:calc(52% + var(--h)*.03);bottom:-2px;width:calc(var(--h)*.28);height:32%;border:1px solid rgba(255,255,255,.85)}
+.p-top{right:calc(3% + var(--h)*.22);top:28px;font-size:.78rem;letter-spacing:.35em;text-transform:uppercase}
+.p-top i{font-style:normal;margin:0 10px}
+.p-more,.p-since{font-size:.8rem;letter-spacing:.35em;text-transform:uppercase;line-height:2}
+.p-more{left:5%;top:34px}
+.p-since{right:2%;bottom:24px;display:none}
+.p-words{left:max(5%,calc(52% - var(--h)*.62));top:26%;animation:rise 1s .35s ease both}
+.poster .p-words h2{font-size:calc(var(--h)*.102);font-weight:500;line-height:.94;letter-spacing:0;margin:0;color:#fbf8f2;text-shadow:0 2px 18px rgba(29,30,25,.75),0 0 3px rgba(29,30,25,.45)}
+.p-words p{max-width:290px;margin-top:18px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;line-height:2}
+.p-list{right:calc(3% + var(--h)*.21);bottom:26%;list-style:none;border-left:2px solid #1d1e19;padding-left:16px;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;line-height:2}
+.p-sign{left:5%;bottom:28px}
+.p-sign>span{font:400 3.6rem/1 'Allura',cursive}
+.p-sign .animated-role{font-size:.95rem;min-height:1.8rem;margin:4px 0 12px}
+@media (max-width:760px){
+.poster{--h:700px}
+.p-top{display:none}
+.p-block{width:55%;height:45%}
+.p-circle{left:42%;top:14%}
+.p-name{right:6px;top:8px;font-size:6.2rem}
+.p-photo{left:42%;height:84%}
+.p-more{left:18px;top:18px;font-size:.65rem}
+.p-words{left:18px;top:auto;bottom:178px}
+.poster .p-words h2{font-size:3.6rem}
+.p-words p,.p-list,.p-frame{display:none}
+.p-sign{left:18px;bottom:16px}
+.p-sign>span{display:none}
+.p-sign .animated-role{color:#fbf8f2;background:#1d1e19;padding:2px 10px;display:inline-block;min-width:230px}
+.p-sign .cta{display:table}
+}
+    @media (max-width:1050px){.p-list{display:none}}
+@media (max-width:560px){nav ul{gap:13px;font-size:.9rem}nav a{font-size:.9rem}}
     </style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
@@ -186,19 +226,25 @@ footer{background:var(--latte);color:var(--coffee);border-color:var(--line)}
         </nav>
     </header>
 
-    <section class="hero">
-        <div class="hero-meta"><span>Turning ideas into impact</span><span class="mono">A / A</span><span>Portfolio 2026</span></div>
-        <div class="hero-content">
-            <div class="hero-text">
-                <h2>Anagha <span>Ankolekar</span></h2>
-                <p class="animated-role"><span class="typed-text"></span><span class="cursor"></span></p>
-                <p class="subtitle">I’m a curious soul turning ideas into intuitive designs and lines of code into impact.</p>
-                <a href="#projects" class="cta">View My Work</a>
-            </div>
-            <div class="hero-image">
-                <img src="profile-cutout.png" alt="Anagha Ankolekar">
-            </div>
+    <section class="poster">
+        <div class="p-block" aria-hidden="true"></div>
+        <div class="p-circle" aria-hidden="true"></div>
+        <div class="p-name" aria-hidden="true">ANAGHA</div>
+        <img class="p-photo" src="profile-hero.webp" alt="Anagha Ankolekar">
+        <div class="p-frame" aria-hidden="true"></div>
+        <p class="p-top">Ideas <i>×</i> Code <i>×</i> Impact</p>
+        <p class="p-more">More<br>than<br>just<br>code.</p>
+        <div class="p-words">
+            <h2>Code<br>Data<br>Design</h2>
+            <p>Turning ideas into intuitive designs and lines of code into impact.</p>
         </div>
+        <ul class="p-list"><li>Odoo and ERP</li><li>Web apps</li><li>Data and AI</li><li>UI design</li></ul>
+        <div class="p-sign">
+            <span>Anagha</span>
+            <p class="animated-role"><span class="typed-text"></span><span class="cursor"></span></p>
+            <a href="#projects" class="cta">View My Work</a>
+        </div>
+        <p class="p-since">Building<br>since<br>2024</p>
     </section>
 
     <section class="profile">
@@ -564,7 +610,7 @@ footer{background:var(--latte);color:var(--coffee);border-color:var(--line)}
     <script>
         (() => {
             const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-            const hero = document.querySelector(".hero");
+            const hero = document.querySelector(".poster");
             if (!calm) [14, 33, 58, 76, 91].forEach((top, i) => {
                 const line = document.createElement("span");
                 line.className = "flow";
@@ -577,7 +623,7 @@ footer{background:var(--latte);color:var(--coffee);border-color:var(--line)}
                 const seen = new IntersectionObserver(entries => entries.forEach(e => {
                     if (e.isIntersecting) { e.target.classList.remove("hidden-until-seen"); seen.unobserve(e.target); }
                 }), { threshold: 0.12 });
-                document.querySelectorAll("h2:not(.hero h2), #about p, .internship-card, .skills-column, .category, .feature, .service, .stats>div, #publications li, #certifications li")
+                document.querySelectorAll("h2:not(.poster h2), #about p, .internship-card, .skills-column, .category, .feature, .service, .stats>div, #publications li, #certifications li")
                     .forEach(el => { el.classList.add("reveal", "hidden-until-seen"); seen.observe(el); });
             }
 
