@@ -191,10 +191,10 @@ header nav a,header nav h1{color:#fff}
 .facts li::before{content:"";width:16px;height:16px;background:#0d0d0d;margin-top:3px}
 .facts b{display:block;font-size:.95rem}
 .person{position:relative}
-.ring{position:absolute;left:50%;top:9%;width:min(360px,100%);aspect-ratio:1;translate:-50% 0;border:20px solid #b8b8b8;border-radius:50%}
-.person>img{position:absolute;left:50%;top:4%;height:165%;max-width:none;translate:-50% 0;filter:drop-shadow(0 8px 18px rgba(0,0,0,.25))}
-.chip{position:absolute;left:-30px;bottom:26px;display:flex;align-items:center;gap:10px;background:#0d0d0d;color:#fff;border-radius:14px;padding:10px 18px 10px 10px;font-size:.78rem;line-height:1.35;white-space:nowrap}
-.chip img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:top}
+.ring{position:absolute;left:50%;top:9%;width:min(300px,90%);aspect-ratio:1;translate:-50% 0;border:18px solid #b8b8b8;border-radius:50%}
+.person>img{position:absolute;left:50%;bottom:0;height:90%;max-width:none;translate:-50% 0;filter:drop-shadow(0 8px 18px rgba(0,0,0,.25))}
+.chip{margin-left:auto;display:flex;align-items:center;gap:10px;background:#0d0d0d;color:#fff;border-radius:14px;padding:8px 18px 8px 8px;font-size:.78rem;line-height:1.35}
+.chip img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:top}
 .chip b{display:block;font-size:.9rem}
 .base{display:flex;justify-content:flex-start;align-items:center;gap:14px;flex-wrap:wrap;color:#fff;padding:18px 18px 20px;font-size:.85rem}
 .base a{color:#fff}
@@ -203,7 +203,7 @@ header nav a,header nav h1{color:#fff}
 .card{height:auto;grid-template-columns:1fr 1fr;padding:30px 28px 0}
 .intro{grid-column:1/-1}
 .person{min-height:420px;overflow:hidden}
-.chip{left:0}
+.chip{margin-left:0}
 }
 @media (max-width:640px){
 .mhero{padding:14px 10px}
@@ -254,12 +254,12 @@ header nav a,header nav h1{color:#fff}
                 <div class="person">
                     <div class="ring" aria-hidden="true"></div>
                     <img src="profile-hero.webp" alt="Anagha Ankolekar">
-                    <div class="chip"><img src="avatar.jpg?v=2" alt=""><span><b>Anagha Ankolekar</b>(Software Developer, Brazen Group)</span></div>
                 </div>
             </div>
             <div class="base">
                 <span>Find me: <a href="https://www.linkedin.com/in/anagha21/" target="_blank">LinkedIn</a> and <a href="https://github.com/Anaghaank" target="_blank">GitHub</a></span>
                 <span class="mid">5 client websites, 2 IEEE papers, 5 certifications</span>
+                <div class="chip"><img src="avatar.jpg?v=2" alt=""><span><b>Anagha Ankolekar</b>(Software Developer, Brazen Group)</span></div>
             </div>
         </div>
     </section>
