@@ -214,6 +214,43 @@ header nav a,header nav h1{color:#fff}
 }
 @media (max-width:560px){nav ul{gap:13px}nav a{font-size:.9rem}}
     h1,h2,h3,h4,h5,.animated-role{text-transform:none;letter-spacing:-.01em}
+    
+/* polish: fit the first screen, card sections */
+header{padding-top:9px;padding-bottom:9px}
+.brand img{width:46px;height:46px}
+@media (min-width:981px){
+.mhero{padding:18px 24px}
+.frame{padding-top:16px}
+.card{height:clamp(430px,calc(100vh - 182px),640px)}
+.base{padding:9px 6px 10px;min-height:66px}
+.intro h2{font-size:clamp(2.2rem,min(4.1vw,8vh),3.6rem)}
+.facts{gap:min(24px,2.6vh)}
+}
+.chip{padding:5px 14px 5px 5px;border-radius:40px}
+.chip img{width:40px;height:40px}
+.profile{flex-direction:column;gap:12px;padding:22px 24px}
+.profile h2{position:static;transform:none;inset:auto;margin:0;padding:0;border:0;font-size:1.1rem}
+.wrap,#skills,.internship-container,#publications,#certifications,#resume,#projects{padding-top:88px}
+.services{gap:18px}
+.service,.internship-card,.category,#skills .skills-column{background:#fff;border:1px solid #d0d0d0;border-radius:20px}
+.service{padding:24px!important;border:1px solid #d0d0d0!important}
+.features{gap:22px}
+.feature{background:#fff!important;border:1px solid #d0d0d0;border-radius:20px;padding:20px!important;transition:transform .2s,box-shadow .2s}
+.feature:hover,.service:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.1)}
+.feature img{padding:0;aspect-ratio:4/3;border-radius:12px}
+.category{padding:20px;border-top:1px solid #d0d0d0}
+#projects .button,.resume-btn{border-radius:12px}
+.internship-card{padding:24px;margin-bottom:14px}
+.internship-logo{border-radius:10px}
+.skills-column{padding:18px 24px!important;margin-bottom:10px}
+.skills-column li{border:0;background:#ececec;border-radius:999px}
+#publications ul,#certifications ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px}
+#publications li,#certifications li{background:#fff;border:1px solid #d0d0d0;border-radius:16px;padding:18px 22px}
+#resume{padding-bottom:88px}
+#contact{background:#0d0d0d;color:#fff}
+#contact h2{border:0;padding:0;color:#fff}
+#contact a{color:#fff}
+footer{background:#0d0d0d;color:#bbb;border-top:1px solid #333}
     </style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
