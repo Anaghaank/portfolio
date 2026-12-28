@@ -53,7 +53,7 @@ header{position:relative;display:flex;justify-content:space-between;align-items:
 
   <header>
     <div class="header-center">My Projects Showcase</div>
-    <a href="/portfolio/index.html" class="header-link">Profile Page</a>
+    <a href="../index.html#projects" class="header-link">Back to portfolio</a>
   </header>
 
 
@@ -265,6 +265,13 @@ description: `
       ${project.github ? `<a class="github-link" href="${project.github}" target="_blank">🔗 View on GitHub</a>` : ""}
     `;
     }
+
+    function openFromAddress() {
+      const key = location.hash.slice(1);
+      if (Object.hasOwn(projects, key)) showProject(key);
+    }
+    addEventListener("hashchange", openFromAddress);
+    openFromAddress();
   </script>
 
 </body>
