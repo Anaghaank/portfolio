@@ -183,6 +183,7 @@
   <div class="container">
     <div class="project-list">
       <h3>📂 Projects</h3>
+      <button onclick="showProject('finance')">AI Driven Financial Planner</button>
       <button onclick="showProject('healthcare')">Proactive Healthcare using SDoH</button>
       <button onclick="showProject('expense')">Personal Expense Tracker</button>
       <button onclick="showProject('vedic')">Vedic Encyclopedia</button>
@@ -192,6 +193,7 @@
       <button onclick="showProject('sentiment')">Sentiment Analysis</button>
       <button onclick="showProject('summary')">Text Summarization</button>
       <button onclick="showProject('thinkbit')">ThinkBit - Aptitude Practice</button>
+      <button onclick="showProject('clients')">Client Websites</button>
     </div>
 
     <div class="project-details" id="projectDetails">
@@ -202,6 +204,17 @@
 
   <script>
     const projects = {
+      finance: {
+        title: "AI Driven Financial Planner (Major Project, Jan – Mar 2025)",
+        description: "AI-powered finance app for expense tracking, budgeting and goal management, with bank statement processing and analytics.",
+        tech: ["Python", "Flask", "MongoDB", "OpenAI GPT-4", "scikit-learn", "pdfplumber", "React"],
+        github: "https://github.com/Anaghaank/AI-Driven-Financial-Planning-Assistant"
+      },
+      clients: {
+        title: "Client Websites",
+        description: `Websites designed, developed and hosted for clients:<ul><li><a href="https://www.tagskills.com" target="_blank">TagSkills</a></li><li><a href="https://www.tagskillsedtech.com" target="_blank">TagSkills EdTech</a></li><li><a href="https://whani.org" target="_blank">Whani</a></li><li><a href="https://www.invayastechnologies.com" target="_blank">Invayas Technologies</a></li><li><a href="https://vinyasskills.com" target="_blank">VinyasSkills</a></li></ul>`,
+        tech: ["HTML", "CSS", "React.js", "Google Sheets", "API Integration", "Figma"]
+      },
       healthcare: {
         title: "Proactive Healthcare using SDoH",
         description: "Predictive healthcare model utilizing Social Determinants of Health to forecast health risks for proactive interventions.",
